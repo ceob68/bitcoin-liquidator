@@ -1,22 +1,23 @@
-# BTC DEX — Automated Market Maker on Bitcoin L1
+# BTC Liquidator — On-Chain Liquidation Engine on Bitcoin L1
 
-First AMM DEX on Bitcoin L1. Constant product x·y=k formula. Swap tokens, provide liquidity, earn fees, and execute flash swaps — all on Bitcoin L1 via OP_NET smart contracts.
+Decentralized liquidation engine built on Bitcoin L1 via OP_NET. Monitor undercollateralized positions across BTCLend, PerpForge and YieldBonds. Liquidate positions below health factor 100% and earn 5% bonus on seized collateral.
 
 ## Contract
-`opt1sqqhv2fkhmfn76zdkge4f0uxgreytpqvymq68nj9c`
+`opt1sqr0s72s45fhlexdexl05lgrjysn9hamnsgtuljwf`
 
 ## Features
-- x·y=k constant product AMM
-- Swap tokens with real-time price impact
-- Add/Remove liquidity — earn LP fees
-- Flash Swaps — borrow with zero collateral, repay in same block
-- Create new pools with custom fee tiers (0.01% to 1.00%)
-- AMM curve visualization in real-time
+- Register positions from any lending/perp protocol
+- Real-time health factor monitoring per position
+- Single and batch liquidation (up to 10 positions per tx)
+- 5% liquidation bonus on seized collateral
+- Oracle price feed updates trigger health recalculation
+- Claim accumulated liquidation rewards
+- Bad debt tracking and protocol fee system
 
 ## Stack
 - Smart Contract: AssemblyScript → WASM · OP_NET Bitcoin L1
-- Frontend: Vanilla HTML/CSS/JS · Single file
+- Frontend: Vanilla HTML/CSS/JS · Single file · War Room UI
 - Deploy: Vercel
 
 ## Live
-https://bitcoin-dex.vercel.app
+https://bitcoin-liquidator.vercel.app

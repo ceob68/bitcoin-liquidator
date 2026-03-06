@@ -17,7 +17,8 @@
     "build:bonds": "asc src/index.ts --target bonds --measure --uncheckedBehavior never",
     "build:perpforge": "asc src/index.ts --target perpforge --measure --uncheckedBehavior never",
     "build:btcoracle": "asc src/index.ts --target btcoracle --config asconfig.json",
-    "build:btcdex": "asc src/index.ts --target btcdex --config asconfig.json"
+    "build:btcdex": "asc src/index.ts --target btcdex --config asconfig.json",
+    "build:btcliquidator": "asc src/index.ts --target btcliquidator --config asconfig.json"
   },
   "author": "BlobMaster41",
   "license": "MIT",

@@ -1,7 +1,7 @@
 {
     "targets": {
-        "btcdex": {
-            "outFile": "build/BTCDex.wasm"
+        "btcliquidator": {
+            "outFile": "build/BTCLiquidator.wasm"
         }
     },
     "options": {
